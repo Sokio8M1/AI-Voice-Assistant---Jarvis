@@ -1,0 +1,90 @@
+{
+    "reminders": [
+        "go out to travel"
+    ],
+    "tasks": [],
+    "notes": [
+        {
+            "note": "this is a jarvis model which works fine",
+            "timestamp": "2025-09-24T23:49:25.753694"
+        },
+        {
+            "note": "this jarvis model note feautre  is working fine",
+            "timestamp": "2025-09-24T23:52:49.323533"
+        },
+        {
+            "note": "this model is successfuly tested!",
+            "timestamp": "2025-09-26T22:58:26.123158"
+        },
+        {
+            "note": "this model works fine",
+            "timestamp": "2025-09-26T23:39:44.260335"
+        },
+        {
+            "note": "the notes get saved to assistant_data.json file. got it?",
+            "timestamp": "2025-09-26T23:40:19.984971"
+        },
+        {
+            "note": "this time i'm using a different recorder, fuck gamebar fuck you xbox",
+            "timestamp": "2025-09-26T23:56:31.760879"
+        },
+        {
+            "note": "fuck you no one can replace jarvis. he is the goat!",
+            "timestamp": "2025-09-30T23:10:55.670856"
+        },
+        {
+            "note": "john lives 2km away from me",
+            "timestamp": "2025-10-06T19:41:00.940724"
+        },
+        {
+            "note": "jarvis is the goat",
+            "timestamp": "2025-10-08T23:04:10.641667"
+        },
+        {
+            "note": "this is the prototype testing i am talking about",
+            "timestamp": "2025-10-13T20:06:15.443671"
+        },
+        {
+            "note": "this is the final test run ok let's go",
+            "timestamp": "2025-10-13T20:52:10.421661"
+        },
+        {
+            "note": "are you capable of handling this model",
+            "timestamp": "2025-10-21T23:00:23.247575"
+        },
+        {
+            "note": "the person watching this video demo are gonna get good idea about how this works",
+            "timestamp": "2025-10-22T18:16:03.506865"
+        }
+    ],
+    "habits": [
+        {
+            "name": "Morning Walk",
+            "streak": 7,
+            "last_done": "2025-10-22"
+        },
+        {
+            "name": "jarvis,  sleeping",
+            "streak": 0,
+            "last_done": null
+        },
+        {
+            "name": "walking",
+            "streak": 0,
+            "last_done": null,
+            "created_at": "2025-10-21T22:46:01.606005"
+        },
+        {
+            "name": "drinking water",
+            "streak": 1,
+            "last_done": "2025-10-21",
+            "created_at": "2025-10-21T22:53:59.550845"
+        },
+        {
+            "name": "reading book",
+            "streak": 1,
+            "last_done": "2025-10-22",
+            "created_at": "2025-10-22T18:19:56.049485"
+        }
+    ]
+}
